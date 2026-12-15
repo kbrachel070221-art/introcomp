@@ -1,0 +1,44 @@
+/* Include padding and borders in each element's width. */
+
+/* Set the page's font, colors, and spacing. */
+body {
+  margin: 0;
+  padding: 24px 24px;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  /*background-image: url("background.jpg");*/
+  background-image: url("111.jpg");
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+}
+
+/* Keep the content centered and easy to read. */
+main {
+  max-width: 600px;
+}
+
+h2 {
+  font-size: 32px;
+  font-weight:300;
+}
+
+nav {
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* Style each project link. */
+a {
+  padding: 16px 20px;
+  color: white;
+  background-color: rgb(0, 0, 0);
+  
+}
+
+/* Change colors when hovering or navigating with the keyboard. */
+a:hover,
+a:focus-visible {
+  background-color: rgb(0, 0, 0);
+  color:white;
+  text-decoration: underline;
+}
